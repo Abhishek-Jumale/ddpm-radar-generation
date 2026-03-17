@@ -1,0 +1,22 @@
+{
+  "ks_test": {
+    "ks_statistic": 0.8903099999999999,
+    "p_value": 0.0
+  },
+  "real_stats": {
+    "peak_mean": 1.0,
+    "peak_std": 0.0,
+    "noise_floor_mean": 0.39792680740356445,
+    "noise_floor_std": 0.04337460547685623,
+    "psnr_mean": 8.053197860717773,
+    "psnr_std": 0.9160477519035339
+  },
+  "generated_stats": {
+    "peak_mean": 0.9999170303344727,
+    "peak_std": 0.0,
+    "noise_floor_mean": 0.8718138337135315,
+    "noise_floor_std": 0.010016522370278835,
+    "psnr_mean": 1.1913788318634033,
+    "psnr_std": 0.09996817260980606
+  }
+}
